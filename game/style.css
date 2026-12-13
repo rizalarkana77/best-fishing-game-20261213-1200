@@ -1,0 +1,20 @@
+/* Dawnlight Angler — page shell. The game itself is drawn on canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; height: 100%;
+  background: #0b1626 radial-gradient(1200px 600px at 50% 0%, #1d3557 0%, #0b1626 70%);
+  font-family: Georgia, 'Times New Roman', serif;
+  overflow: hidden;
+}
+#stage {
+  height: 100vh; display: flex; align-items: center; justify-content: center;
+}
+canvas {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: auto; aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 3px #2c1c10, 0 0 0 5px #8a5a2b;
+  cursor: crosshair;
+  user-select: none; -webkit-user-select: none;
+  touch-action: none;
+}
